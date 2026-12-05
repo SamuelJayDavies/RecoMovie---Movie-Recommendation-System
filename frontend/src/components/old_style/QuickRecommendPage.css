@@ -1,0 +1,156 @@
+body {
+    color: whitesmoke;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+    user-select: none;
+}
+
+.background {
+    padding: 1rem;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url('./../../public/assets/movie-wall.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.title-area {
+    flex: 1;
+    text-align: center;
+}
+
+.top-right-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    justify-content: flex-end;
+    margin-bottom: 3rem;
+}
+
+.top-right-buttons img {
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease-in-out;
+}
+.top-right-buttons img:hover {
+    border-radius: 50%;
+}
+
+.icon-button {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.icon-button:hover {
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.quick-recommend-pannel {
+    width: 90%;
+    min-height: 90%;
+    padding: 2rem;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: rgba(0,0,0,0.6);
+}
+
+.quick-recommend-pannel h1 {
+    margin: none;
+    padding-bottom: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+hr {
+    width: 100%;
+}
+
+.button-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.button-grid button {
+    text-align: center;
+    padding: 3rem 2rem;
+
+    font-weight: bold;
+    
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.button-grid button:hover {
+    background-color: orange;
+    color: whitesmoke;
+    transform: scale(1.05);
+}
+
+#highlighed-btn {
+    background-color: orange;
+    color: black
+}
+
+::placeholder {
+    color: whitesmoke;
+}
+
+.search-bar {
+    background: none;
+    background-color: rgba(0,0,0,0);
+    border: none;
+    border-bottom: 2px solid whitesmoke;
+    color: whitesmoke;
+    padding: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+
+    text-align: center;
+}
+
+.collaborative-area {
+    background-color: rgba(128, 128, 128, 0.5);
+    padding: 1rem;
+    width: 100%;
+    border-radius: 5px;
+    pointer-events: none;
+    opacity: 0.6;
+}

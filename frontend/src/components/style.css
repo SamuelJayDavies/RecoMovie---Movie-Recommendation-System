@@ -1,0 +1,537 @@
+/* Welcome Page and General */
+body {
+    color: whitesmoke;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+    user-select: none;
+}
+
+.background {
+    padding: 1rem;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url('./../../public/assets/movie-wall.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.pannel {
+    width: 90%;
+    min-height: 90%;
+    padding: 2rem;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: rgba(0,0,0,0.6);
+}
+
+.welcome-pannel h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    
+    margin-bottom: 3em;
+}
+
+hr {
+    width: 100%;
+    margin-bottom: 1em;
+}
+
+.button-options {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: 1px solid whitesmoke;
+    background-color: #414040f5;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #5a5959f5;
+    transform: scale(1.05);
+}
+
+#highlighed-btn {
+    background-color: orange;
+    color: black
+}
+
+/* Signup Page and Login Page */
+.form-row {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    align-items: center;
+    width: 100%;
+}
+
+.signup-form,
+.login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid whitesmoke;
+    background-color: #414040f5;
+    color: white;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input[type="text"] {
+    color: white;
+}
+
+/* Quick Recommend Page */
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.title-area {
+    flex: 1;
+    text-align: center;
+}
+
+.top-right-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    justify-content: flex-end;
+    margin-bottom: 3rem;
+}
+
+.top-right-buttons img {
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease-in-out;
+}
+.top-right-buttons img:hover {
+    border-radius: 50%;
+}
+
+.icon-button {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.icon-button:hover {
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.quick-recommend-pannel h1 {
+    margin: none;
+    padding-bottom: none;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.button-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.button-grid button {
+    text-align: center;
+    padding: 3rem 2rem;
+
+    font-weight: bold;
+    
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.button-grid button:hover {
+    background-color: orange;
+    color: whitesmoke;
+    transform: scale(1.05);
+}
+
+::placeholder {
+    color: whitesmoke;
+}
+
+.search-bar {
+    background: none;
+    background-color: rgba(0,0,0,0);
+    border: none;
+    border-bottom: 2px solid whitesmoke;
+    color: whitesmoke;
+    padding: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+
+    text-align: center;
+
+}
+
+.collaborative-area {
+    padding: 1rem;
+    width: 100%;
+    border-radius: 5px;
+    pointer-events: none;
+    opacity: 0.6;
+
+    margin-top: 2rem;
+}
+
+/* Featured Demographic Page */
+
+.button-grid-demographic {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 1rem;
+    align-items: stretch;                 
+    justify-items: stretch;              
+    margin-bottom: 2rem;
+    color: whitesmoke;
+  }
+
+.button-grid-demographic button {
+    text-align: center;
+    width: 100%;
+    padding: 3rem 2rem;
+
+    font-weight: bold;
+    
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+
+.button-grid-demographic button:hover {
+    background-color: orange;
+    color: whitesmoke;
+    transform: scale(1.25);
+}
+
+
+.category-button.top-rated {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/top-rated.jpg');
+    background-size: cover;
+}
+
+.category-button.marvel {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/marvel.jpg');
+    background-size: cover;
+}
+
+.category-button.disney {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/disney.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.category-button.star-wars {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/star-wars.jpeg');
+    background-position-y: 35%;
+    background-size: cover;
+}
+
+.category-button.pixar {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/pixar.jpg');
+    background-position-y: 50%;
+    background-size: cover;
+}
+
+.category-button.harry-potter {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/harry-potter.jpg');
+    background-size: cover;
+}
+
+.category-button.most-popular {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/most-popular.jpg');
+    background-size: cover;
+}
+
+.category-button.dc {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/dc.jpg');
+    background-size: cover;
+}
+
+.category-button.james-bond {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px rgb(0, 0, 0);
+    background-image: url('./../../public/assets/james-bond.jpg');
+    background-size: cover;
+}
+
+.search-bar-area {
+    position: relative; 
+}
+
+.autocomplete-list {
+    background: white;
+    color: black;
+    list-style: none;
+    margin-top: 0.3rem;
+    padding-left: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+.autocomplete-list li {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.autocomplete-list li:hover {
+    background-color: orange;
+    color: white;
+}
+
+/* Movie Page */
+.rating-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.user-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.movie-core-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    margin-bottom: 2rem;
+}
+
+.movie-poster img {
+    width: 20rem;
+    height: 30rem;
+    border-radius: 10px;
+    box-shadow: 10px 5px 5px rgba(0,0,0,0.5);
+}
+
+.genre-list, .actor-area {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.movie-synopsis {
+    font-size: 1.2rem;
+    text-align: justify;
+}
+
+.cast-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+}
+
+.cast-pannel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.cast-pannel img {
+    width: 8rem;
+    height: 8rem;
+}
+
+.keyword-list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1rem;
+}
+
+/* Circle Rating */
+.rating-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    --size: 15rem;
+    --thickness: 1.5rem;
+    --rating-fill: 0;
+}
+
+.rating-container.small {
+    --size: 5rem;
+    --thickness: 0.5rem;
+}
+  
+.rating-ring {
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    background: conic-gradient(
+      #ff9100 calc(var(--rating-fill) * 1%),
+      #e0e0e0 0
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.75);
+}
+  
+.rating-content {
+    width: calc(var(--size) - var(--thickness) * 2);
+    height: calc(var(--size) - var(--thickness) * 2);
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+  
+.rating-score {
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: none;
+    color: black;
+}
+  
+.rating-votes {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: white;
+    text-align: center;
+}
+
+.rating-container.small .rating-score {
+    font-size: 1.5rem;
+    text-shadow: none;
+    color: black;
+}
+
+.rating-container.small {
+    --size: 5rem;
+    --thickness: 0.5rem;
+}
+
+/* Demographic Results Page */
+.results-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    
+}
+
+.movie-card {
+    display: flex;
+    text-align: start;
+
+    background-color: rgba(117, 115, 115, 0.377);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 10px 5px 5px rgba(0,0,0,0.5);
+    transition: all 0.3s ease-in-out;
+
+    cursor: pointer;
+}
+
+.movie-card:hover {
+    transition: background-color 1s ease-in-out, transform 0.5s ease-in-out;
+    transform: scale(1.05, 1.05);
+    background-color: black;
+}
+
+.movie-gap {
+    width: 50%;
+}

@@ -1,0 +1,71 @@
+body {
+    color: whitesmoke;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1);
+    user-select: none;
+}
+
+.background {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url('./../../public/assets/movie-wall.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.welcome-pannel {
+    width: 90%;
+    min-height: 90%;
+    padding: 2rem;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: rgba(0,0,0,0.6);
+}
+
+.welcome-pannel h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    
+    margin-bottom: 3em;
+}
+
+hr {
+    width: 100%;
+}
+
+.button-options {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+button {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: 1px solid whitesmoke;
+    background-color: #414040f5;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #5a5959f5;
+    transform: scale(1.05);
+}
+
+#highlighed-btn {
+    background-color: orange;
+    color: black
+}

@@ -1,0 +1,85 @@
+.button-grid-demographic {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    color: whitesmoke;
+}
+
+.button-grid-demographic button {
+    text-align: center;
+    padding: 3rem 2rem;
+
+    font-weight: bold;
+    
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.button-grid-demographic button:hover {
+    background-color: orange;
+    color: whitesmoke;
+    transform: scale(1.05);
+}
+
+.category-button.top-rated {
+    color: white;
+    background-image: url('./../../public/assets/top-rated.jpg');
+}
+
+.search-bar-area {
+    position: relative; 
+}
+
+.autocomplete-list {
+    background: white;
+    color: black;
+    list-style: none;
+    margin-top: 0.3rem;
+    padding-left: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+.autocomplete-list li {
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.autocomplete-list li:hover {
+    background-color: orange;
+    color: white;
+}
+
+/*
+.category-button.marvel {
+    background-image: url('/assets/featured/marvel.jpg');
+}
+.category-button.disney {
+    background-image: url('/assets/featured/disney.jpg');
+}
+.category-button.star-wars {
+    background-image: url('/assets/featured/star-wars.jpg');
+}
+.category-button.pixar {
+    background-image: url('/assets/featured/pixar.jpg');
+}
+.category-button.harry-potter {
+    background-image: url('/assets/featured/harry-potter.jpg');
+}
+.category-button.lord-of-the-rings {
+    background-image: url('/assets/featured/lord-of-the-rings.jpg');
+}
+*/
