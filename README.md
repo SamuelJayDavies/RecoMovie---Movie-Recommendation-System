@@ -206,7 +206,3 @@ These routes describe the existing implementation, not a verified production API
 - Move recommendation initialisation out of module imports and avoid a dense all-pairs similarity matrix.
 - Correct registration, authentication, rating updates and recommendation error handling.
 - Add deterministic unit tests and an offline evaluation comparing recommendation quality and runtime, using suitable baselines and ranking metrics.
-
-## Academic context
-
-Developed by Samuel Davies as a final-year BEng Software Engineering project at Swansea University. The repository documents an academic exploration of recommender systems and full-stack software development, rather than a production-ready service.
